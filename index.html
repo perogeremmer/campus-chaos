@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#09163b">
+<title>Campus Chaos • Arcade Lab</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="./assets/title.webp" as="image">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="Campus Chaos">
+  <div id="loading" role="status">Bel segera berbunyi…</div>
+  <section id="menu" hidden aria-label="Menu utama">
+    <img id="title" alt="Campus Chaos">
+    <div class="menu-actions">
+      <button data-do="solo" class="pop primary"><span data-icon="play"></span> Main Solo <span class="hotkey">ENTER</span></button>
+      <div class="pair">
+        <button data-do="party" class="pop blue"><span data-icon="party"></span> Mabar</button>
+        <button data-do="drill" class="pop"><span data-icon="book"></span> Latihan</button>
+      </div>
+      <div class="best"><canvas data-art="props-11" data-size="60"></canvas><span id="best"></span></div>
+    </div>
+    <div class="tools">
+      <button data-do="help" class="tool" title="Cara main" aria-label="Cara main">?</button>
+      <button data-do="sound" class="tool" title="Suara" aria-label="Suara"></button>
+      <button data-do="settings" class="tool" title="Pengaturan" aria-label="Pengaturan"><span data-icon="gear"></span></button>
+    </div>
+    <button data-do="speed" id="speed" class="pop yellow" hidden>Kelas Kilat</button>
+  </section>
+  <section id="play" hidden aria-label="Arena">
+    <div id="top">
+      <div class="phase"><div id="term"></div><div id="round"></div></div>
+      <div class="prompt" aria-live="polite"><h1 id="titleGame"></h1><div id="how"></div></div>
+      <div id="clock"></div>
+      <button data-do="pause" id="pause" class="tool" aria-label="Jeda" title="Jeda (Esc)"><span data-icon="pause"></span></button>
+    </div>
+    <div id="time"><div></div></div>
+    <canvas id="world" width="1280" height="480"></canvas>
+    <canvas id="action" width="1280" height="480" aria-label="Lapangan permainan"></canvas>
+    <div id="hud"></div>
+    <canvas id="splash" width="1280" height="720" hidden></canvas><div id="pads"></div><button data-do="skip" id="skip" hidden>Lewati · Spasi ▶</button>
+  </section>
+  <section id="sheet" hidden aria-label="Pilihan permainan"></section>
+  <section id="overlay" hidden role="dialog" aria-modal="true"></section>
+  <span id="fps" hidden></span>
+</main>
+<div id="rotate">Putar layar untuk area main yang lebih luas.</div>
+<script src="./main.js"></script>
+</body>
+</html>

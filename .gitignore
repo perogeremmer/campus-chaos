@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+/*.png
+/bench-*.json
+.env*
+.DS_Store
